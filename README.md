@@ -1,6 +1,6 @@
 # gazette-theme-folio
 
-Folio is the Gazette world used by Post-AGI Economics. Scholarly stillness meets a wider view of ordinary activity and its arrangements. Mineral stock, a scholarly serif and parallel registers keep the inquiry composed. [WORLD.md](WORLD.md) records the accepted opening, nine axes, page ranges and motifs still to draw.
+Folio is the Gazette world used by Post-AGI Economics. Its pages keep a scholarly stillness, and its imagery sets ordinary activity inside the wider arrangements around it. Matte mineral paper stock, a scholarly serif and parallel registers keep the inquiry composed. [WORLD.md](WORLD.md) describes the accepted Home opening, the nine design axes, how much expression each kind of page carries and the motifs still to draw.
 
 [![Post-AGI Economics Home with native Folio motion](docs/preview.gif)](https://post-agi-economics.org/)
 
@@ -10,9 +10,9 @@ The [presentation package](presentation.toml) extends `gazette-theme-base` using
 
 Bind `theme:folio`, `theme:base` and the resources declared in `presentation.toml` in a Gazette workspace. Gazette’s `docs/theme-reference.md` describes the engine contract; Base’s `docs/start-a-world.md` describes fixture bindings and its README gives the shared verification command. This package is not a standalone site.
 
-Change values at `design-tokens`, then run its `npm run build`, `npm run capture` and `npm run check:captures`. [Token provenance](tokens/SOURCE.md) and [font provenance](fonts/SOURCE.md) record captured inputs and licences. The delivered display, reading and system faces are WOFF2 resources.
+Change values at `design-tokens`, then run its `npm run build`, `npm run capture` and `npm run check:captures`. [Token sources](tokens/SOURCE.md) and [font sources](fonts/SOURCE.md) list the captured inputs and their licences. The delivered display, reading and system faces are WOFF2 resources.
 
-Inspect the quiet resting opening, opening-film reveal, focal point, sequential premise lines and stock transition after the opening. Check comparisons with both cases and their common criteria together. Cover light and dark, normal and reduced motion, wide and handheld layouts, opened controls and print. A successful build establishes neither visual continuity nor design acceptance. Start with [AGENTS.md](AGENTS.md).
+Inspect the opening at rest on quiet stock, the film appearing through the aperture, the focal point held just above the divider, the two premise lines arriving one after the other, and the navigation returning to its stock colours after the opening. Check comparisons with both cases and their common criteria together. Cover light and dark, normal and reduced motion, wide and handheld layouts, opened controls and print. A passing build establishes neither visual continuity nor design acceptance. Start with [AGENTS.md](AGENTS.md).
 
 ## Licence
 

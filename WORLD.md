@@ -2,39 +2,41 @@
 
 ## For
 
-Folio is Post-AGI Economics’ world for systemic inquiry. Its accepted opening starts on quiet mineral stock and reveals the supplied film through a fine dither aperture, holding the focal point above the detail divider while two premise lines arrive in reading order. That reveal is its loudest piece. Scholarly type, parallel registers and narrow sage state light carry the quieter argument without making scenic scale into economic evidence.
+Folio is Post-AGI Economics’ world for systemic inquiry. Its accepted opening starts on quiet mineral stock and reveals the supplied film through a fine dither aperture, holding the focal point above the detail divider while two premise lines arrive in reading order. That reveal is its loudest piece. Scholarly type, parallel registers and a narrow sage light on held state carry the quieter argument.
 
 Envelope: Institutional.
 
 An institutional publication of systemic inquiry: essays, formal working papers where authored, notebooks and models, project landings, and indexes. Dominant tasks: follow an economic or institutional argument, examine a model, or read and cite a formal document. Number, version and access belong to real papers, not to every piece. Institutional seriousness dominates; its imagery relates ordinary activity to larger arrangements without treating scale as evidence.
 
+Base’s `docs/material-words.md` defines the material words this brief uses, among them stock, sheet, register, emulsion, emission, and Baseline and Peak.
+
 ## Character
 
 **Organizing idea: systemic inquiry in parallel registers.** Ordinary activity remains legible within wider arrangements. Related views can be encountered in sequence or held together; measured quantities share an interval only where their sources support that comparison. Series, number, version and section give formal papers their institutional address.
 
-**Controlled contrast: scholarly stillness and lived systemic depth.** Reading is matte, even and composed; an expressive field can move between an ordinary encounter and its wider setting. A change of view makes a relationship available for inquiry without asserting a computed result. Emission stays narrow and fully perceptible on the selected paper or cell. Parallel placement supports comparison; numbering geometry belongs to numbered work.
+**Controlled contrast: scholarly stillness and lived systemic depth.** Reading is matte, even and composed; an expressive field can move between an ordinary encounter and its wider setting. A change of view makes a relationship available for inquiry. Emission stays narrow and fully perceptible on the selected paper or cell. Parallel placement supports comparison; numbering geometry belongs to numbered work.
 
 ## The accepted opening
 
-Home keeps its bottom-anchored premise, detail registers, hairline divider and research action. Its default resting field is quiet mineral stock; the supplied film appears through the shared fine dither aperture. The source focal point stays centred just above the divider across aspect ratios. The earlier foreground film is not loaded by Home. A foreground film remains an optional authored form with its own film-and-poster treatment.
+Home keeps its bottom-anchored premise, detail registers, hairline divider and research action. Its default resting field is quiet mineral stock; the supplied film appears through the shared fine dither aperture. The source focal point stays centred just above the divider across aspect ratios. Home no longer loads the earlier foreground film; a foreground film is an optional authored form with its own film-and-poster treatment.
 
-The two premise lines reveal in reading order, one before the other. Copy has bounded legibility support during the reveal; the primary action stays shadow-free. Navigation returns to the current stock roles beyond the opening. Reduced motion and unavailable playback retain complete copy on quiet stock or the supplied foreground still. Base owns these shared behaviours; the source owner supplies films and registration. Scenic scale does not establish economic evidence.
+The two premise lines reveal in reading order, one before the other. Copy has bounded legibility support during the reveal; the primary action stays shadow-free. Navigation returns to the current stock roles beyond the opening. Reduced motion and unavailable playback retain complete copy on quiet stock or the supplied foreground still. Base owns these shared behaviours; the source owner supplies films and registration.
 
 ## Axes
 
-Type, material, current compositions and shared control recipes carry the world today. The rows below mark unfinished directions explicitly; a named token is not evidence that its proposed effect is drawn.
+Type, material, current compositions and shared control recipes carry the world today. The rows below say which directions are still unbuilt; a token can carry a name before anything draws its effect. [Not yet drawn](#not-yet-drawn) gathers those directions in one place.
 
 | Axis | Expression and implementation | Tokens |
 | --- | --- | --- |
 | Material character | Neutral mineral stock, heavy and matte; sheet for abstract and citation beds; the anodised plane for notebook code and the command surface; emulsion for authored scene fields and bounded charts. | `world.*.paper`, `world.*.sheet`, `world.*.tint`, `world.*.metal`, `world.material.emulsion` |
 | Raster and texture | None on stock: even institutional paper. Painted texture belongs to the authored imagery, preserving broad planes and selective detail rather than spreading grain beneath prose. | `world.material.raster.pitch`, `world.material.raster.opacity` |
-| Geometry | Parallel registers and equal-weight comparison rows are implemented. Ordinary controls and narrative comparison sheets inherit Base’s contour and focus. A paper address and top outer notch for paper or figure numbers remain intended forms for actual numbered work, not a completed formal-paper composition. | `world.geometry.plate-edge`, `world.*.line`, `world.*.strong-line` |
+| Geometry | Parallel registers and equal-weight comparison rows are implemented. Ordinary controls and narrative comparison sheets inherit Base’s contour and focus. A paper address and top outer notch for paper or figure numbers are still to draw, and belong to actual numbered work. | `world.geometry.plate-edge`, `world.*.line`, `world.*.strong-line` |
 | Display inflection | An institutional scholarly serif with optical sizing, at moderate weight and loose setting; figures in the same face, tabular; clearly distinct from the proportional reading face. | `world.type.display.family`, `world.type.display.width`, `world.type.display.weight`, `world.type.numeric.family`, `world.type.system.case` |
-| Figure rhythm | Current comparisons keep cases and criteria at equal standing. Figures retain supplied unit, scope and source in their row; no hero numeral substitutes for them. Numbered figures keep captions below. Intended tabular rhythm and generous caption intervals use ordinary reading today; the world’s figure-scale, interval and caption-gap tokens have no local stylesheet readers. | `world.figure.scale-step`, `world.figure.interval`, `world.figure.caption.gap` |
+| Figure rhythm | Current comparisons keep cases and criteria at equal standing. Figures retain supplied unit, scope and source in their row; no hero numeral substitutes for them. Numbered figures keep captions below. Figures use ordinary reading styles for now; the intended tabular rhythm and generous caption intervals are still to draw, and no stylesheet in this repository reads the world’s figure-scale, interval or caption-gap tokens. | `world.figure.scale-step`, `world.figure.interval`, `world.figure.caption.gap` |
 | Emission hue and spectral light | A cool pale-sage emission, narrow, tight and fully perceptible, held on the selected paper, section or cell; even key light over the page. | `world.illumination.emission`, `world.illumination.emission-strength`, `world.illumination.emission-spread`, `world.illumination.key`, `world.illumination.key-angle` |
 | Crop behaviour | Reading figures remain contained with their captions. Home’s current aperture reveals the supplied film within its composed field. A broader scenic bleed remains a design permission, and `world.crop.bleed` is not a working layout control. | `world.crop.bleed` |
-| Optical depth | Reading, analytical rows and comparison tables stay on stable surfaces. The aperture reveals depth in the supplied film; shared optical controls keep their own bounded surface. The intended near/middle/wider scene relation is not a generic `world.depth.*` renderer and implies no inevitable economic stages. | `world.depth.planes`, `world.depth.offset`, `world.depth.blur` |
-| Expressive motion curve | The interface direction is a measured interval at neutral pace, no bounce, with plain linear settling. Current premise lines arrive in sequence and the aperture follows its shared player; the film keeps its own edit. A counted step between panels is an intended cut for authored ordered material, with numbering only when supplied. | `world.motion.expressive-easing`, `world.motion.expressive-spring.*`, `world.motion.expressive-scale`, `world.motion.decay` |
+| Optical depth | Reading, analytical rows and comparison tables stay on stable surfaces. The aperture reveals depth in the supplied film; shared optical controls keep their own bounded surface. The near, middle and wider scene relation is still to draw, and it is not a generic `world.depth.*` renderer. | `world.depth.planes`, `world.depth.offset`, `world.depth.blur` |
+| Expressive motion curve | The interface direction is a measured interval at neutral pace, no bounce, with plain linear settling. Current premise lines arrive in sequence and the aperture follows its shared player; the film keeps its own edit. A counted step between panels, a cut for authored ordered material with numbering only when supplied, is still to draw. | `world.motion.expressive-easing`, `world.motion.expressive-spring.*`, `world.motion.expressive-scale`, `world.motion.decay` |
 
 Accent is a mineral teal-green (`world.*.accent`, `world.*.focus`); the stillness, scholarly type and parallel geometry identify the world with accent removed.
 
@@ -57,13 +59,13 @@ Scene illumination and human movement belong to the authored setting. The interf
 | --- | --- | --- |
 | Home | ordinary activity and wider arrangements share the field: changes of scale retain their human reference | each view holds a human encounter and enough setting to locate it: the wider inquiry survives a closer frame |
 | Reading | the section list beside the text, current section lit: a formal paper is crossed and cited by its supplied numbering | a compact position mark: the essay or paper is resumed by its actual section address |
-| Paper (intended; selector unfinished) | none | a direct access action beside the paper's address: in hand the reader has often arrived from a citation to obtain the paper |
+| Paper (selector still to implement) | none | a direct access action beside the paper's address: in hand the reader has often arrived from a citation to obtain the paper |
 
 ## Signature surfaces
 
 Base’s `docs/page-families.md` governs component responsibilities and responsive continuity. Collection or series orientation sits apart from the local section address and citation tools, on quiet mineral stock. Formal paper landings expose their supplied abstract, version and access; full papers and essays retain sustained reading. Related inquiry stays distinct from ordered continuation.
 
-Baseline is the least expression a page should show; Peak is its most. The table gives design requirements, not automatic rendering controls. Proposed motifs remain unbuilt where noted.
+Baseline is the least expression a page should show; Peak is its most. The table gives design requirements, not automatic rendering controls. [Not yet drawn](#not-yet-drawn) lists the motifs in it that are still to draw.
 
 | Page mode | Dominant use in this world | Baseline | Peak |
 | --- | --- | --- | --- |
@@ -96,13 +98,13 @@ The selected `folio/collection-directory.html` uses Base’s bookmark anatomy an
 
 ## Still to implement
 
-- No formal-paper composition is implemented. The programme and ordinary project compositions are available; they do not manufacture manuscript metadata or evidence.
+- The programme and ordinary project compositions are built; the formal-paper composition and its Paper selector are still to implement, and wait for actual paper metadata. The built compositions do not manufacture manuscript metadata or evidence.
 
 ## Not yet drawn
 
-The accepted opening uses the supplied opening film behind the aperture. A general parallel-register field and numbered plate remain unbuilt; each requires a particular inquiry and supplied material. Formal paper notches and a Paper selector wait for actual paper metadata. The figure-scale and crop tokens do not draw these forms.
+The accepted opening uses the supplied opening film behind the aperture. The general parallel-register field and the numbered plate below are still to draw; each requires a particular inquiry and supplied material. The paper address and formal paper notches wait for actual paper metadata. The figure-scale and crop tokens do not draw these forms. Four directions from the axes above are still to draw as well: the tabular figure rhythm with its generous caption intervals; the broader scenic bleed; the near, middle and wider scene relation; and the counted step between panels.
 
-- **Parallel-register field**: related views take their authored places in sequence or comparison, keeping the human encounter meaningful within the broader setting. Readable holds carry the question; complete still compositions preserve the relationship. Measured curves use labelled registers and their actual interval. Illustration supplies an encounter, never a forecast or computed mechanism.
+- **Parallel-register field**: related views take their authored places in sequence or comparison, keeping the human encounter meaningful within the broader setting. Readable holds carry the question; complete still compositions preserve the relationship. Measured curves use labelled registers and their actual interval. Illustration supplies an encounter.
 - **Numbered plate**: a multi-panel figure whose panels take their numbered positions (1a, 1b, …) in reading order under inquiry, framed by its paper and figure number, captioned below.
 
 ## Why it has this shape

@@ -1,6 +1,6 @@
 # Composing Folio pages
 
-The [presentation package](../presentation.toml) declares the exact component and resource contract. The [world brief](../WORLD.md) records the accepted composition and its reasons. Base’s `docs/page-families.md`, `docs/reading.md`, `docs/listings-and-cards.md` and `docs/films-and-scenes.md` own the shared behavior.
+This page says which Folio template and components an author selects for each kind of page, and which parts Base owns. The [presentation package](../presentation.toml) declares the exact component and resource contract. The [world brief](../WORLD.md) records the accepted composition and its reasons. Base’s `docs/page-families.md`, `docs/reading.md`, `docs/listings-and-cards.md` and `docs/films-and-scenes.md` own the shared behavior.
 
 ## Authored programme and project pages
 
@@ -10,17 +10,17 @@ For a simultaneous comparison, `research-comparison` holds an introductory label
 
 `register-copy` carries continuous Markdown by default. Its optional `question`, `premise`, `context` and `conclusion` roles identify the opening and comparison registers explicitly; each role can contain several paragraphs through Base’s prose flow in `docs/reading.md`.
 
-A directory's `programme-section` puts its `context` register before the heading and continuous copy. Paragraph position does not assign a role. All copy, distinctions and evidence remain in Content. These forms do not create formal papers, computed results or a finished cinematic sequence.
+A directory's `programme-section` puts its `context` register before the heading and continuous copy. Paragraph position does not assign a role. All copy, distinctions and evidence stay in Content; these forms arrange what Content supplies. They do not create formal papers, computed results or a finished cinematic sequence.
 
 ## Ambient editorial opening
 
 `editorial-film` is one viewport in ordinary flow. Content supplies `editorial-copy` containing `editorial-title` and `editorial-details`. Without `editorial-source`, the opening uses the current mineral stock, with an optional `editorial-reveal-source` film behind the shared dither aperture. An authored foreground film still uses a resolved `editorial-source` and complete poster in `editorial-still`. The latter groups `editorial-caption` beside `editorial-description`; no paragraph position infers these roles.
 
-The opening uses restrained reading type, one hairline and staggered entry. The actual publication identity stays centred within bounded navigation across page families; five-destination directories balance three links before it and two plus utilities after it. Base selects the compact menu independently; reading rails retain their own layout.
+The opening uses restrained reading type, one hairline and staggered entry. The publication’s actual identity stays centred in the bounded navigation on every page family; five-destination directories balance three links before it and two plus utilities after it. Base selects the compact menu independently; reading rails retain their own layout.
 
-The controller-bound Home masthead stays fixed over the film and its continuation. Base’s existing ambient-position state returns the header to the current stock palette after the film; shared film-ink support follows that palette and the measured header clearance remains active. Without the controller, the full native navigation retains its original readable overlay fallback.
+The controller-bound Home masthead stays fixed over the film and its continuation. After the film, Base’s ambient-position state returns the header to the current stock palette; shared film-ink support follows that palette and the measured header clearance stays in place. Without the controller, the full native navigation keeps its original readable overlay as the fallback.
 
-Base's optional `module:ambient-video` owns the shared visibility, preferences and teardown lifecycle. Its `mountAmbientSurface` export activates the reveal without creating or acquiring a foreground video; `mountAmbientVideo` adds muted looping playback and poster fallback. The shared Settings motion preference controls the atmospheric scene; it has no separate playback control, scroll clock or sampled frame list. Reduced motion, unavailable foreground playback and no script retain the supplied poster and complete copy. The quiet opening retains its stock and complete copy when motion or scripts are unavailable. Print retains ordinary text without scenic height. Navigation changes to stock as the opening leaves, and the continuation and bounded colophon keep their own reading groups. The composing workspace selects the media resource. Loading it locally does not establish permission to publish it.
+Base's optional `module:ambient-video` owns the shared visibility, preferences and teardown lifecycle. Its `mountAmbientSurface` export activates the reveal without creating or acquiring a foreground video; `mountAmbientVideo` adds muted looping playback and poster fallback. The shared Settings motion preference controls the atmospheric scene; it has no separate playback control, scroll clock or sampled frame list. A foreground film shows its supplied poster and complete copy when motion is reduced, foreground playback is unavailable or no script runs, and the quiet opening keeps its stock and complete copy when motion or scripts are unavailable. Print retains ordinary text without scenic height. Navigation changes to stock as the opening leaves, and the continuation and bounded colophon keep their own reading groups. The composing workspace selects the media resource. Loading it locally does not establish permission to publish it.
 
 ## Collection bookmarks
 

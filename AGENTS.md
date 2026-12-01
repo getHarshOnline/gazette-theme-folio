@@ -4,7 +4,7 @@ Read [WORLD.md](WORLD.md) and [Compositions](docs/compositions.md). Apply `gazet
 
 This repository owns Folio’s presentation. `design-tokens` owns values and the workspace supplies identity, content, selected sources and destinations. Follow the [build and check route](README.md#build-and-check); edit values at the producer, not in generated captures.
 
-Preserve the opening film through the aperture and its focal registration above the divider. Foreground film is an optional source form, not the current Home selection. Keep parallel cases equal and assign copy roles explicitly. Paper remains a future selector for actual papers; programme accounts use Sequence and ordinary projects Product.
+Preserve the opening film through the aperture and its focal registration above the divider. Foreground film is an optional source form, not the current Home selection. Keep parallel cases equal and assign copy roles explicitly. Programme accounts use Sequence and ordinary projects use Product; Paper remains a future selector for actual papers.
 
 Check recognition without accent and held light in both modes. Fixtures use fictional content; presentation preserves facts, units, sources, status and destinations. Report engine gaps to Base or Gazette’s owner while retaining the approved treatment. Implementation and checks do not constitute approval. Work in this repository; the workspace chooses what renders.
 
